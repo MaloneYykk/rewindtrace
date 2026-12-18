@@ -6,7 +6,19 @@
 
 ## Quick start
 
-With Python 3.11 or later, try the synthetic example from a release checkout. The CLI uses only the standard library.
+Install the [PyPI release](https://pypi.org/project/rewindtrace/0.1.1/) with Python 3.11 or later. On macOS or Linux:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install rewindtrace==0.1.1
+.venv/bin/rewindtrace --version
+```
+
+To review a saved Codex exec export, run `.venv/bin/rewindtrace run.jsonl`, replacing `run.jsonl` with your file.
+
+### Try the included demo
+
+To try RewindTrace on synthetic data, run the example from the release checkout.
 
 ```sh
 git clone --depth 1 --branch v0.1.1 https://github.com/MaloneYykk/rewindtrace.git
