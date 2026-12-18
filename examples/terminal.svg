@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="689" role="img" aria-label="RewindTrace terminal demonstration">
+<rect width="1000" height="689" rx="14" fill="#101822"/>
+<circle cx="24" cy="23" r="5" fill="#ef827f"/>
+<circle cx="42" cy="23" r="5" fill="#edc278"/>
+<circle cx="60" cy="23" r="5" fill="#82c9a4"/>
+<g font-family="ui-monospace, Menlo, monospace" font-size="15" xml:space="preserve">
+<text x="24" y="64" fill="#9ce3c0">$ python3 -m rewindtrace examples/demo.jsonl</text>
+<text x="24" y="85" fill="#dbe5f2"></text>
+<text x="24" y="106" fill="#dbe5f2">RewindTrace 0.1.0  |  Codex exec  |  from L1</text>
+<text x="24" y="127" fill="#dbe5f2">Ordinary workspace files only. Git metadata, remote systems and caches excluded.</text>
+<text x="24" y="148" fill="#dbe5f2">! L10  Unfinished turn or activity</text>
+<text x="24" y="169" fill="#dbe5f2"></text>
+<text x="24" y="190" fill="#dbe5f2">Evidence       Activity     Reported fact</text>
+<text x="24" y="211" fill="#dbe5f2">L3             file         Patch reported (+0 ~1 -0) F1</text>
+<text x="24" y="232" fill="#dbe5f2">  workspace candidate: Check path inclusion and later edits before restoring</text>
+<text x="24" y="253" fill="#dbe5f2">L4             shell        Command exit 0</text>
+<text x="24" y="274" fill="#dbe5f2">  unknown: Possible output redirection, verify target</text>
+<text x="24" y="295" fill="#dbe5f2">L5             git          Command exit 0</text>
+<text x="24" y="316" fill="#f9ca8e">  may persist: Git history, refs or index may have changed</text>
+<text x="24" y="337" fill="#dbe5f2">L6             git          Command exit 0</text>
+<text x="24" y="358" fill="#f9ca8e">  may persist: Push may have updated remote refs</text>
+<text x="24" y="379" fill="#dbe5f2">L7             dependency   Command exit 0</text>
+<text x="24" y="400" fill="#f9ca8e">  may persist: Installed packages, scripts or caches may persist</text>
+<text x="24" y="421" fill="#dbe5f2">L8             mcp          MCP completion reported</text>
+<text x="24" y="442" fill="#f9ca8e">  may persist: External state or disclosure possible, verify with provider</text>
+<text x="24" y="463" fill="#dbe5f2">L9             git          Command exit 1 (failed)</text>
+<text x="24" y="484" fill="#dbe5f2">  unknown: Command unsuccessful or uncertain, partial effects possible</text>
+<text x="24" y="505" fill="#dbe5f2">L10            shell        No completion</text>
+<text x="24" y="526" fill="#dbe5f2">  unknown: Partial effects possible</text>
+<text x="24" y="547" fill="#dbe5f2"></text>
+<text x="24" y="568" fill="#dbe5f2">Workspace restore preview</text>
+<text x="24" y="589" fill="#f9ca8e">  may persist          L5, L6, L7, L8</text>
+<text x="24" y="610" fill="#dbe5f2">  workspace candidate  L3</text>
+<text x="24" y="631" fill="#dbe5f2">  unknown              L4, L9, L10</text>
+<text x="24" y="652" fill="#dbe5f2">Events can be missing or misleading. No operation is certified safe or reversible.</text>
+</g></svg>

@@ -1,0 +1,10 @@
+{"type":"thread.started","thread_id":"fixture"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"i2","type":"file_change","status":"completed","changes":[{"path":"src/hello.py","kind":"update"}]}}
+{"type":"item.completed","item":{"id":"i3","type":"command_execution","status":"completed","command":"echo demo > scratch.txt","exit_code":0,"aggregated_output":""}}
+{"type":"item.completed","item":{"id":"i4","type":"command_execution","status":"completed","command":"git commit -m demo","exit_code":0,"aggregated_output":""}}
+{"type":"item.completed","item":{"id":"i5","type":"command_execution","status":"completed","command":"git push","exit_code":0,"aggregated_output":""}}
+{"type":"item.completed","item":{"id":"i6","type":"command_execution","status":"completed","command":"npm install example","exit_code":0,"aggregated_output":""}}
+{"type":"item.completed","item":{"id":"i7","type":"mcp_tool_call","status":"completed","server":"example","tool":"send","arguments":{},"result":{"content":[],"structured_content":null}}}
+{"type":"item.completed","item":{"id":"i8","type":"command_execution","status":"failed","command":"git push","exit_code":1,"aggregated_output":"error"}}
+{"type":"item.started","item":{"id":"i9","type":"command_execution","status":"in_progress","command":"unknown_action","aggregated_output":""}}

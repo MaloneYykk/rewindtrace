@@ -1,0 +1,27 @@
+RewindTrace 0.1.0  |  Codex exec  |  from L1
+Ordinary workspace files only. Git metadata, remote systems and caches excluded.
+! L10  Unfinished turn or activity
+
+Evidence       Activity     Reported fact
+L3             file         Patch reported (+0 ~1 -0) F1
+  workspace candidate: Check path inclusion and later edits before restoring
+L4             shell        Command exit 0
+  unknown: Possible output redirection, verify target
+L5             git          Command exit 0
+  may persist: Git history, refs or index may have changed
+L6             git          Command exit 0
+  may persist: Push may have updated remote refs
+L7             dependency   Command exit 0
+  may persist: Installed packages, scripts or caches may persist
+L8             mcp          MCP completion reported
+  may persist: External state or disclosure possible, verify with provider
+L9             git          Command exit 1 (failed)
+  unknown: Command unsuccessful or uncertain, partial effects possible
+L10            shell        No completion
+  unknown: Partial effects possible
+
+Workspace restore preview
+  may persist          L5, L6, L7, L8
+  workspace candidate  L3
+  unknown              L4, L9, L10
+Events can be missing or misleading. No operation is certified safe or reversible.

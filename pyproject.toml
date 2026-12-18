@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rewindtrace"
+version = "0.1.0"
+description = "Read-only side-effect review for Codex exec JSONL"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+rewindtrace = "rewindtrace.__main__:main"
+
+[tool.setuptools]
+packages = ["rewindtrace"]

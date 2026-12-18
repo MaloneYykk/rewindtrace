@@ -1,0 +1,5 @@
+{"type": "thread.started"}
+{"type": "turn.started"}
+{"type": "item.started", "item": {"type": "command_execution", "id": "cmd1", "command": "/usr/bin/true", "exit_code": null, "status": "in_progress"}}
+{"type": "item.completed", "item": {"type": "command_execution", "id": "cmd1", "command": "/usr/bin/true", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"type": "command_execution", "id": "cmd2", "command": "/usr/bin/false", "exit_code": null, "status": "in_progress"}}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+*.jsonl
+!examples/demo.jsonl
+!examples/public-48346.jsonl
+!examples/codex-0.178.0.jsonl
+!examples/codex-0.178.0-prefix.jsonl
+.env*
+.DS_Store

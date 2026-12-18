@@ -1,0 +1,3 @@
+{"type":"item.completed","item":{"id":"event0","type":"command_execution","command":"/bin/bash -lc \"[removed] >> [removed]\"","aggregated_output":"[removed]","exit_code":0,"status":"completed"}}
+{"type":"item.completed","item":{"id":"event1","type":"command_execution","command":"/bin/bash -lc \"[removed] >> [removed]\"","aggregated_output":"","exit_code":0,"status":"completed"}}
+{"type":"item.completed","item":{"id":"event2","type":"command_execution","command":"/bin/bash -lc \"[removed] >> [removed]\"","aggregated_output":"[removed]","exit_code":0,"status":"completed"}}
