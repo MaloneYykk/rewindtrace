@@ -1,4 +1,4 @@
-RewindTrace 0.1.0  |  Codex exec  |  from L1
+RewindTrace 0.1.1  |  Codex exec  |  from L1
 Ordinary workspace files only. Git metadata, remote systems and caches excluded.
 ! L10  Unfinished turn or activity
 

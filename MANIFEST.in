@@ -1,0 +1,5 @@
+include build.py CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include examples/demo.jsonl examples/demo.txt
+include tests/*.py examples/codex-0.178.0*.jsonl examples/public-48346.jsonl
+include examples/README.md examples/terminal.gif examples/render*.py
+recursive-include docs *.md *.example

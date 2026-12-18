@@ -1,7 +1,7 @@
 from .analysis import summarize
 from .codex import InvalidStream, parse
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 
 def audit(source, since=1):

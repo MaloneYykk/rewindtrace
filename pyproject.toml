@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rewindtrace"
-version = "0.1.0"
+version = "0.1.1"
 description = "Read-only side-effect review for Codex exec JSONL"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -16,3 +16,8 @@ rewindtrace = "rewindtrace.__main__:main"
 
 [tool.setuptools]
 packages = ["rewindtrace"]
+
+[project.urls]
+Homepage = "https://github.com/MaloneYykk/rewindtrace"
+Issues = "https://github.com/MaloneYykk/rewindtrace/issues"
+Changelog = "https://github.com/MaloneYykk/rewindtrace/blob/main/CHANGELOG.md"
